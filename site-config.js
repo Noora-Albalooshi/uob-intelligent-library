@@ -5,7 +5,7 @@
    ========================================================= */
 window.SITE_CONFIG = {
   // Your custom domain once you have it, e.g. "uob-ils.me" (no https://)
-  domain: "",
+  domain: "www.uob-intelligent-library.site",
 
   // Professional email on that domain, e.g. "contact@uob-ils.me"
   email: "library@uob.edu.bh",
@@ -17,10 +17,10 @@ window.SITE_CONFIG = {
 
   // Demo video. Use ONE of these:
   //   youtubeId: the part after "v=" in a YouTube link (can be Unlisted)
-  //   videoFile: a file inside the site, e.g. "assets/video/demo.mp4"
+  //   videoFile: a file inside the site, e.g. "demo.mp4"
   demo: {
     youtubeId: "",
-    videoFile: "assets/video/demo.mp4",
+    videoFile: "demo.mp4",
     // Only fill this if the real system becomes publicly reachable.
     liveUrl: ""
   },

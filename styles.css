@@ -758,7 +758,7 @@ a:hover { color: var(--primary-dark); }
 @media (max-width: 420px) { .brand-logo { height: 36px; } .brand .brand-text { display: none; } }
 
 .mk-logo-img { height: 22px; width: auto; }
-.mk-hero { background: linear-gradient(rgba(0,54,111,.7), rgba(0,54,111,.7)), url(../img/students-table.webp) center 35% / cover; }
+.mk-hero { background: linear-gradient(rgba(0,54,111,.7), rgba(0,54,111,.7)), url(students-table.webp) center 35% / cover; }
 .mk-tiles div { background-size: cover !important; background-position: center !important; }
 .mk-tiles div span { position: absolute; left: 10%; right: 8%; bottom: 22%; z-index: 2; color: #fff; font-size: 8.5px; font-weight: 600; line-height: 1.2; }
 
@@ -806,12 +806,12 @@ a:hover { color: var(--primary-dark); }
 /* ===== Gold flowing lines (same artwork as the library website's x-header-lines / college-lines) ===== */
 .hero-grid-bg, .page-hero .hero-grid-bg {
   inset: 0 0 auto auto; width: min(70%, 1000px); height: 300px; opacity: .55;
-  background: url(../img/gold-lines-light.svg) no-repeat right top / 100% 100%;
+  background: url(gold-lines-light.svg) no-repeat right top / 100% 100%;
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 60%); mask-image: linear-gradient(90deg, transparent 0%, #000 60%);
 }
 .hero > .hero-grid-bg { height: 360px; }
 .grid-lines, .cta .grid-lines {
-  opacity: 1; background: url(../img/gold-lines-dark.svg) no-repeat right bottom / 100% 100%;
+  opacity: 1; background: url(gold-lines-dark.svg) no-repeat right bottom / 100% 100%;
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 45%, #000 88%); mask-image: linear-gradient(90deg, transparent 0%, transparent 45%, #000 88%);
 }
 .cta .grid-lines { -webkit-mask-image: linear-gradient(180deg, transparent 35%, #000 100%); mask-image: linear-gradient(180deg, transparent 35%, #000 100%); }
@@ -819,9 +819,9 @@ a:hover { color: var(--primary-dark); }
   .grid-lines { opacity: .6; -webkit-mask-image: linear-gradient(180deg, transparent 55%, #000 100%); mask-image: linear-gradient(180deg, transparent 55%, #000 100%); }
   .hero-grid-bg, .page-hero .hero-grid-bg { width: 100%; height: 200px; opacity: .4; }
 }
-.member-top::after { background: url(../img/gold-lines-dark.svg) no-repeat right bottom / 140% 100%; }
-.video-poster::before { background: url(../img/gold-lines-dark.svg) no-repeat right bottom / 100% 100%; -webkit-mask-image: linear-gradient(180deg, transparent 40%, #000 100%); mask-image: linear-gradient(180deg, transparent 40%, #000 100%); }
-.sol-visual::before { opacity: .45; background: url(../img/gold-lines-light.svg) no-repeat right top / 100% 70%; -webkit-mask-image: none; mask-image: none; }
+.member-top::after { background: url(gold-lines-dark.svg) no-repeat right bottom / 140% 100%; }
+.video-poster::before { background: url(gold-lines-dark.svg) no-repeat right bottom / 100% 100%; -webkit-mask-image: linear-gradient(180deg, transparent 40%, #000 100%); mask-image: linear-gradient(180deg, transparent 40%, #000 100%); }
+.sol-visual::before { opacity: .45; background: url(gold-lines-light.svg) no-repeat right top / 100% 70%; -webkit-mask-image: none; mask-image: none; }
 
 /* ===== Technology logos ===== */
 .tech svg { width: 24px; height: 24px; flex: none; }
