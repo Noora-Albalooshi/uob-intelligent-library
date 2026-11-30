@@ -110,6 +110,33 @@
     });
   });
 
+  /* ---------- Library film behind the home hero: plays in view, pauses out of view ---------- */
+  (function () {
+    var film = document.querySelector("[data-film]");
+    if (!film) return;
+    var video = film.querySelector("video"), toggle = film.querySelector(".film-toggle");
+    var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var loaded = false, inView = true, manual = null;
+    function load() {
+      if (loaded) return; loaded = true;
+      video.addEventListener("playing", function () { video.classList.add("is-ready"); }, { once: true });
+      video.src = film.getAttribute("data-src"); video.load();
+    }
+    function update() {
+      var wants = manual === false ? false : manual === true ? (inView && !document.hidden) : (inView && !document.hidden && !motion.matches);
+      if (wants) { load(); var p = video.play(); if (p && p.catch) p.catch(function () {}); }
+      else if (!video.paused) video.pause();
+      film.classList.toggle("is-paused", !wants);
+      toggle.setAttribute("aria-label", wants ? "Pause the background film" : "Play the background film");
+    }
+    toggle.hidden = false;
+    toggle.addEventListener("click", function () { manual = video.paused; update(); });
+    document.addEventListener("visibilitychange", update);
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) { es.forEach(function (e) { inView = e.isIntersecting; update(); }); }, { threshold: 0.15 }).observe(film);
+    } else { update(); }
+  })();
+
   /* ---------- Demo video ---------- */
   var vs = document.querySelector("[data-video]");
   if (vs) {

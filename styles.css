@@ -1197,3 +1197,16 @@ html { scroll-padding-top: 150px; }
 .video-poster.cover .play, .cover-logo { flex: none; }
 @media (max-width: 480px) { .cover-logo { height: 40px; } .video-poster.cover h2 { font-size: 1.125rem; line-height: 1.25; } .video-poster.cover .play { width: 52px; height: 52px; margin-top: 12px; } .video-poster.cover .play svg { width: 22px; height: 22px; } }
 .mini-arch > li.pair { align-items: stretch; }
+
+
+/* ---------- Library film as the home hero background (silent, looping) ---------- */
+.hero2-video { opacity: 0; transition: opacity .8s ease; object-position: 50% 50%; }
+.hero2-video.is-ready { opacity: 1; }
+.film-toggle { position: absolute; z-index: 3; right: max(24px, calc((100% - var(--container, 1200px)) / 2)); top: 24px; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.7); border-radius: 2px; background: rgba(0,54,111,.55); color: #fff; cursor: pointer; }
+.film-toggle:hover { background: rgba(0,54,111,.85); }
+.film-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.film-toggle[hidden] { display: none; }
+.film-toggle .i-play, .is-paused > .film-toggle .i-pause { display: none; }
+.is-paused > .film-toggle .i-play { display: block; }
+@media (max-width: 640px) { .film-toggle { right: 16px; top: 16px; width: 40px; height: 40px; } }
+@media (max-width: 640px) { .hero2 { padding-top: 68px; } .film-toggle { top: 14px; } }
