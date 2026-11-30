@@ -1210,3 +1210,12 @@ html { scroll-padding-top: 150px; }
 .is-paused > .film-toggle .i-play { display: block; }
 @media (max-width: 640px) { .film-toggle { right: 16px; top: 16px; width: 40px; height: 40px; } }
 @media (max-width: 640px) { .hero2 { padding-top: 68px; } .film-toggle { top: 14px; } }
+@media (min-width: 1024px) { .tech-grid.tech-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ---------- Scrollable page preview inside the browser frame (home) ---------- */
+.frame-scroll { position: relative; aspect-ratio: 16 / 10; overflow-y: auto; overflow-x: hidden; background: #fff; scrollbar-width: thin; scrollbar-color: #9DB3CE #EEF3F9; }
+.frame-scroll:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
+.frame-scroll .frame-real { height: auto; }
+.frame-hint { position: sticky; bottom: 16px; display: block; width: max-content; margin: -52px auto 16px; transform: translateY(0); padding: 8px 16px; border-radius: 999px; background: rgba(0,54,111,.88); color: #fff; font-size: .875rem; font-weight: 500; pointer-events: none; transition: opacity .3s; }
+.frame-scroll.is-scrolled .frame-hint { opacity: 0; }
+@media (max-width: 640px) { .frame-scroll { aspect-ratio: 4 / 5; } }

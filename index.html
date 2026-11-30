@@ -36,14 +36,13 @@
 </header>
 <main id="main">
 
-<section class="hero2 on-blue" data-film data-src="library-film.mp4">
+<section class="hero2 on-blue" data-film data-src="library-film.mp4" data-src-sd="library-film-sd.mp4">
   <img class="hero2-bg" src="tour-poster.webp" alt="" fetchpriority="high">
   <video class="hero2-bg hero2-video" muted playsinline loop preload="none" tabindex="-1" aria-hidden="true"></video>
   <button type="button" class="film-toggle" aria-label="Pause the background film" hidden>
     <svg class="i-pause" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx=".5"/><rect x="9.5" y="2" width="3.5" height="12" rx=".5"/></svg>
     <svg class="i-play" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.2v11.6a.6.6 0 0 0 .9.5l9.2-5.8a.6.6 0 0 0 0-1L4.9 1.7a.6.6 0 0 0-.9.5z"/></svg>
   </button>
-  <div class="grid-lines"></div>
   <div class="container">
     <div class="hero2-copy">
       <h1 class="display rise">One Place. Endless Knowledge.</h1>
@@ -54,7 +53,10 @@
 </section>
 <div class="container hero2-frame rise r3"><figure style="margin:0"><div class="frame">
     <div class="frame-bar"><span class="frame-dots"><i></i><i></i><i></i></span><span class="frame-url">UOB Library · Home</span><span style="width:42px"></span></div>
-    <img class="frame-real" src="home.webp" alt="The University of Bahrain Library homepage: navigation, the Search Discovery box with its resource selector, and the Central Library photo" loading="lazy" width="1600" height="1000"></div></figure></div>
+    <div class="frame-scroll" tabindex="0" role="region" aria-label="The University of Bahrain Library homepage. Scroll to see the whole page.">
+      <img class="frame-real" src="home-full.webp" alt="The University of Bahrain Library homepage from top to bottom: navigation, Search Discovery, collection numbers, library services, databases by college, latest research, announcements, the library film, video sessions and the footer" width="2000" height="7104">
+      <span class="frame-hint" aria-hidden="true">Scroll to explore</span>
+    </div></div></figure></div>
 
 <section class="section" style="padding-top:72px">
   <div class="container">

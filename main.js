@@ -120,7 +120,9 @@
     function load() {
       if (loaded) return; loaded = true;
       video.addEventListener("playing", function () { video.classList.add("is-ready"); }, { once: true });
-      video.src = film.getAttribute("data-src"); video.load();
+      var conn = navigator.connection || {};
+      var small = window.innerWidth < 900 || conn.saveData || /(^|-)2g$/.test(conn.effectiveType || "");
+      video.src = film.getAttribute(small ? "data-src-sd" : "data-src"); video.load();
     }
     function update() {
       var wants = manual === false ? false : manual === true ? (inView && !document.hidden) : (inView && !document.hidden && !motion.matches);
@@ -136,6 +138,11 @@
       new IntersectionObserver(function (es) { es.forEach(function (e) { inView = e.isIntersecting; update(); }); }, { threshold: 0.15 }).observe(film);
     } else { update(); }
   })();
+
+  /* ---------- Scrollable page preview: hide the hint once the visitor scrolls it ---------- */
+  document.querySelectorAll(".frame-scroll").forEach(function (el) {
+    el.addEventListener("scroll", function () { el.classList.toggle("is-scrolled", el.scrollTop > 24); }, { passive: true });
+  });
 
   /* ---------- Demo video ---------- */
   var vs = document.querySelector("[data-video]");
